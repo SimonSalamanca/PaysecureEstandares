@@ -1,0 +1,53 @@
+@import '@fontsource/sora/700.css';
+@import '@fontsource/dm-sans/400.css';
+@import '@fontsource/dm-sans/500.css';
+@import '@fontsource/dm-mono/500.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --primary: #1F3864;
+    --primary-hover: #2E75B6;
+    --secondary: #2E75B6;
+    --surface: #F4F7FB;
+    --success: #16A34A;
+    --error: #DC2626;
+    --foreground: #111827;
+    --foreground-soft: #6B7280;
+    --border: #E5E7EB;
+    --radius: 1rem;
+  }
+}
+
+@layer components {
+  .card-entry {
+    animation: fadeInUp 300ms ease-out;
+  }
+
+  .result-block {
+    background-color: #EBF3FB;
+    font-family: 'DM Mono', monospace;
+    font-size: 2.25rem;
+    line-height: 2.5rem;
+    padding: 1.5rem;
+    border-radius: 1rem;
+  }
+
+  .currency-input-prefix {
+    @apply absolute left-3 top-1/2 -translate-y-1/2 font-mono text-foreground-soft pointer-events-none;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
